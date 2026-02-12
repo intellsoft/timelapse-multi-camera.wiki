@@ -59,3 +59,7 @@ ffmpeg -framerate 10 -i frame%03d.jpg -c:v libx264 -r 30 -pix_fmt yuv420p timela
 
 ### جمع‌بندی
 با چند دستور ساده ffmpeg تایم‌لپس دوربین مداربسته می‌توانید ساعت‌ها فیلم یا هزاران تصویر را در چند دقیقه کوتاه مشاهده کنید. این روش سریع، رایگان و انعطاف‌پذیر است و امکان کنترل کامل سرعت و کیفیت ویدئو را فراهم می‌کند.
+---
+🔗 **راهنمای کامل نرم‌افزار تایم‌لپس دوربین مداربسته:**
+
+👉 [https://intellsoft.ir/docs/cctv-camera-timelapse-software-guide/](https://intellsoft.ir/docs/cctv-camera-timelapse-software-guide/?utm_source=github_wiki&utm_medium=wiki&utm_campaign=timelapse_docs)

@@ -56,3 +56,7 @@
 با دنبال کردن این روش‌ها، شما می‌توانید به سادگی مجموعه‌ای از عکس‌های ثابت را به یک ویدیوی **تایم‌لپس** جذاب با **خروجی MP4** تبدیل کرده و آن را با دیگران به اشتراک بگذارید.
 
 </div>
+---
+🔗 **راهنمای کامل نرم‌افزار تایم‌لپس دوربین مداربسته:**
+
+👉 [https://intellsoft.ir/docs/cctv-camera-timelapse-software-guide/](https://intellsoft.ir/docs/cctv-camera-timelapse-software-guide/?utm_source=github_wiki&utm_medium=wiki&utm_campaign=timelapse_docs)
